@@ -1,0 +1,990 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		446B1A532F65EA7D00E805C6 /* claude-code-notify Watch App.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = 446B1A522F65EA7D00E805C6 /* claude-code-notify Watch App.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		446B1A3D2F65EA7D00E805C6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 446B1A272F65EA7C00E805C6 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 446B1A2E2F65EA7C00E805C6;
+			remoteInfo = "claude-code-notify";
+		};
+		446B1A472F65EA7D00E805C6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 446B1A272F65EA7C00E805C6 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 446B1A2E2F65EA7C00E805C6;
+			remoteInfo = "claude-code-notify";
+		};
+		446B1A542F65EA7D00E805C6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 446B1A272F65EA7C00E805C6 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 446B1A512F65EA7D00E805C6;
+			remoteInfo = "claude-code-notify Watch App";
+		};
+		446B1A622F65EA7E00E805C6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 446B1A272F65EA7C00E805C6 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 446B1A512F65EA7D00E805C6;
+			remoteInfo = "claude-code-notify Watch App";
+		};
+		446B1A6C2F65EA7E00E805C6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 446B1A272F65EA7C00E805C6 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 446B1A512F65EA7D00E805C6;
+			remoteInfo = "claude-code-notify Watch App";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		446B1A782F65EA7E00E805C6 /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				446B1A532F65EA7D00E805C6 /* claude-code-notify Watch App.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		446B1A2F2F65EA7C00E805C6 /* claude-code-notify.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "claude-code-notify.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		446B1A3C2F65EA7D00E805C6 /* claude-code-notifyTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "claude-code-notifyTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		446B1A462F65EA7D00E805C6 /* claude-code-notifyUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "claude-code-notifyUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		446B1A522F65EA7D00E805C6 /* claude-code-notify Watch App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "claude-code-notify Watch App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		446B1A612F65EA7E00E805C6 /* claude-code-notify Watch AppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "claude-code-notify Watch AppTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		446B1A6B2F65EA7E00E805C6 /* claude-code-notify Watch AppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "claude-code-notify Watch AppUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		446B1A312F65EA7C00E805C6 /* claude-code-notify */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "claude-code-notify";
+			sourceTree = "<group>";
+		};
+		446B1A3F2F65EA7D00E805C6 /* claude-code-notifyTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "claude-code-notifyTests";
+			sourceTree = "<group>";
+		};
+		446B1A492F65EA7D00E805C6 /* claude-code-notifyUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "claude-code-notifyUITests";
+			sourceTree = "<group>";
+		};
+		446B1A562F65EA7D00E805C6 /* claude-code-notify Watch App */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "claude-code-notify Watch App";
+			sourceTree = "<group>";
+		};
+		446B1A642F65EA7E00E805C6 /* claude-code-notify Watch AppTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "claude-code-notify Watch AppTests";
+			sourceTree = "<group>";
+		};
+		446B1A6E2F65EA7E00E805C6 /* claude-code-notify Watch AppUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "claude-code-notify Watch AppUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		446B1A2C2F65EA7C00E805C6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		446B1A392F65EA7D00E805C6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		446B1A432F65EA7D00E805C6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		446B1A4F2F65EA7D00E805C6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		446B1A5E2F65EA7E00E805C6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		446B1A682F65EA7E00E805C6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		446B1A262F65EA7C00E805C6 = {
+			isa = PBXGroup;
+			children = (
+				446B1A312F65EA7C00E805C6 /* claude-code-notify */,
+				446B1A3F2F65EA7D00E805C6 /* claude-code-notifyTests */,
+				446B1A492F65EA7D00E805C6 /* claude-code-notifyUITests */,
+				446B1A562F65EA7D00E805C6 /* claude-code-notify Watch App */,
+				446B1A642F65EA7E00E805C6 /* claude-code-notify Watch AppTests */,
+				446B1A6E2F65EA7E00E805C6 /* claude-code-notify Watch AppUITests */,
+				446B1A302F65EA7C00E805C6 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		446B1A302F65EA7C00E805C6 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				446B1A2F2F65EA7C00E805C6 /* claude-code-notify.app */,
+				446B1A3C2F65EA7D00E805C6 /* claude-code-notifyTests.xctest */,
+				446B1A462F65EA7D00E805C6 /* claude-code-notifyUITests.xctest */,
+				446B1A522F65EA7D00E805C6 /* claude-code-notify Watch App.app */,
+				446B1A612F65EA7E00E805C6 /* claude-code-notify Watch AppTests.xctest */,
+				446B1A6B2F65EA7E00E805C6 /* claude-code-notify Watch AppUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		446B1A2E2F65EA7C00E805C6 /* claude-code-notify */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 446B1A792F65EA7E00E805C6 /* Build configuration list for PBXNativeTarget "claude-code-notify" */;
+			buildPhases = (
+				446B1A2B2F65EA7C00E805C6 /* Sources */,
+				446B1A2C2F65EA7C00E805C6 /* Frameworks */,
+				446B1A2D2F65EA7C00E805C6 /* Resources */,
+				446B1A782F65EA7E00E805C6 /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				446B1A552F65EA7D00E805C6 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				446B1A312F65EA7C00E805C6 /* claude-code-notify */,
+			);
+			name = "claude-code-notify";
+			packageProductDependencies = (
+			);
+			productName = "claude-code-notify";
+			productReference = 446B1A2F2F65EA7C00E805C6 /* claude-code-notify.app */;
+			productType = "com.apple.product-type.application";
+		};
+		446B1A3B2F65EA7D00E805C6 /* claude-code-notifyTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 446B1A7C2F65EA7E00E805C6 /* Build configuration list for PBXNativeTarget "claude-code-notifyTests" */;
+			buildPhases = (
+				446B1A382F65EA7D00E805C6 /* Sources */,
+				446B1A392F65EA7D00E805C6 /* Frameworks */,
+				446B1A3A2F65EA7D00E805C6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				446B1A3E2F65EA7D00E805C6 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				446B1A3F2F65EA7D00E805C6 /* claude-code-notifyTests */,
+			);
+			name = "claude-code-notifyTests";
+			packageProductDependencies = (
+			);
+			productName = "claude-code-notifyTests";
+			productReference = 446B1A3C2F65EA7D00E805C6 /* claude-code-notifyTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		446B1A452F65EA7D00E805C6 /* claude-code-notifyUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 446B1A7F2F65EA7E00E805C6 /* Build configuration list for PBXNativeTarget "claude-code-notifyUITests" */;
+			buildPhases = (
+				446B1A422F65EA7D00E805C6 /* Sources */,
+				446B1A432F65EA7D00E805C6 /* Frameworks */,
+				446B1A442F65EA7D00E805C6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				446B1A482F65EA7D00E805C6 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				446B1A492F65EA7D00E805C6 /* claude-code-notifyUITests */,
+			);
+			name = "claude-code-notifyUITests";
+			packageProductDependencies = (
+			);
+			productName = "claude-code-notifyUITests";
+			productReference = 446B1A462F65EA7D00E805C6 /* claude-code-notifyUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		446B1A512F65EA7D00E805C6 /* claude-code-notify Watch App */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 446B1A752F65EA7E00E805C6 /* Build configuration list for PBXNativeTarget "claude-code-notify Watch App" */;
+			buildPhases = (
+				446B1A4E2F65EA7D00E805C6 /* Sources */,
+				446B1A4F2F65EA7D00E805C6 /* Frameworks */,
+				446B1A502F65EA7D00E805C6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				446B1A562F65EA7D00E805C6 /* claude-code-notify Watch App */,
+			);
+			name = "claude-code-notify Watch App";
+			packageProductDependencies = (
+			);
+			productName = "claude-code-notify Watch App";
+			productReference = 446B1A522F65EA7D00E805C6 /* claude-code-notify Watch App.app */;
+			productType = "com.apple.product-type.application";
+		};
+		446B1A602F65EA7E00E805C6 /* claude-code-notify Watch AppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 446B1A822F65EA7E00E805C6 /* Build configuration list for PBXNativeTarget "claude-code-notify Watch AppTests" */;
+			buildPhases = (
+				446B1A5D2F65EA7E00E805C6 /* Sources */,
+				446B1A5E2F65EA7E00E805C6 /* Frameworks */,
+				446B1A5F2F65EA7E00E805C6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				446B1A632F65EA7E00E805C6 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				446B1A642F65EA7E00E805C6 /* claude-code-notify Watch AppTests */,
+			);
+			name = "claude-code-notify Watch AppTests";
+			packageProductDependencies = (
+			);
+			productName = "claude-code-notify Watch AppTests";
+			productReference = 446B1A612F65EA7E00E805C6 /* claude-code-notify Watch AppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		446B1A6A2F65EA7E00E805C6 /* claude-code-notify Watch AppUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 446B1A852F65EA7E00E805C6 /* Build configuration list for PBXNativeTarget "claude-code-notify Watch AppUITests" */;
+			buildPhases = (
+				446B1A672F65EA7E00E805C6 /* Sources */,
+				446B1A682F65EA7E00E805C6 /* Frameworks */,
+				446B1A692F65EA7E00E805C6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				446B1A6D2F65EA7E00E805C6 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				446B1A6E2F65EA7E00E805C6 /* claude-code-notify Watch AppUITests */,
+			);
+			name = "claude-code-notify Watch AppUITests";
+			packageProductDependencies = (
+			);
+			productName = "claude-code-notify Watch AppUITests";
+			productReference = 446B1A6B2F65EA7E00E805C6 /* claude-code-notify Watch AppUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		446B1A272F65EA7C00E805C6 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2630;
+				LastUpgradeCheck = 2630;
+				TargetAttributes = {
+					446B1A2E2F65EA7C00E805C6 = {
+						CreatedOnToolsVersion = 26.3;
+					};
+					446B1A3B2F65EA7D00E805C6 = {
+						CreatedOnToolsVersion = 26.3;
+						TestTargetID = 446B1A2E2F65EA7C00E805C6;
+					};
+					446B1A452F65EA7D00E805C6 = {
+						CreatedOnToolsVersion = 26.3;
+						TestTargetID = 446B1A2E2F65EA7C00E805C6;
+					};
+					446B1A512F65EA7D00E805C6 = {
+						CreatedOnToolsVersion = 26.3;
+					};
+					446B1A602F65EA7E00E805C6 = {
+						CreatedOnToolsVersion = 26.3;
+						TestTargetID = 446B1A512F65EA7D00E805C6;
+					};
+					446B1A6A2F65EA7E00E805C6 = {
+						CreatedOnToolsVersion = 26.3;
+						TestTargetID = 446B1A512F65EA7D00E805C6;
+					};
+				};
+			};
+			buildConfigurationList = 446B1A2A2F65EA7C00E805C6 /* Build configuration list for PBXProject "claude-code-notify" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 446B1A262F65EA7C00E805C6;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 446B1A302F65EA7C00E805C6 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				446B1A2E2F65EA7C00E805C6 /* claude-code-notify */,
+				446B1A3B2F65EA7D00E805C6 /* claude-code-notifyTests */,
+				446B1A452F65EA7D00E805C6 /* claude-code-notifyUITests */,
+				446B1A512F65EA7D00E805C6 /* claude-code-notify Watch App */,
+				446B1A602F65EA7E00E805C6 /* claude-code-notify Watch AppTests */,
+				446B1A6A2F65EA7E00E805C6 /* claude-code-notify Watch AppUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		446B1A2D2F65EA7C00E805C6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		446B1A3A2F65EA7D00E805C6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		446B1A442F65EA7D00E805C6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		446B1A502F65EA7D00E805C6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		446B1A5F2F65EA7E00E805C6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		446B1A692F65EA7E00E805C6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		446B1A2B2F65EA7C00E805C6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		446B1A382F65EA7D00E805C6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		446B1A422F65EA7D00E805C6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		446B1A4E2F65EA7D00E805C6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		446B1A5D2F65EA7E00E805C6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		446B1A672F65EA7E00E805C6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		446B1A3E2F65EA7D00E805C6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 446B1A2E2F65EA7C00E805C6 /* claude-code-notify */;
+			targetProxy = 446B1A3D2F65EA7D00E805C6 /* PBXContainerItemProxy */;
+		};
+		446B1A482F65EA7D00E805C6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 446B1A2E2F65EA7C00E805C6 /* claude-code-notify */;
+			targetProxy = 446B1A472F65EA7D00E805C6 /* PBXContainerItemProxy */;
+		};
+		446B1A552F65EA7D00E805C6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 446B1A512F65EA7D00E805C6 /* claude-code-notify Watch App */;
+			targetProxy = 446B1A542F65EA7D00E805C6 /* PBXContainerItemProxy */;
+		};
+		446B1A632F65EA7E00E805C6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 446B1A512F65EA7D00E805C6 /* claude-code-notify Watch App */;
+			targetProxy = 446B1A622F65EA7E00E805C6 /* PBXContainerItemProxy */;
+		};
+		446B1A6D2F65EA7E00E805C6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 446B1A512F65EA7D00E805C6 /* claude-code-notify Watch App */;
+			targetProxy = 446B1A6C2F65EA7E00E805C6 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		446B1A732F65EA7E00E805C6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		446B1A742F65EA7E00E805C6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		446B1A762F65EA7E00E805C6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "claude-code-notify";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = "chin.claude-code-notify";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "chin.claude-code-notify.watchkitapp";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 26.2;
+			};
+			name = Debug;
+		};
+		446B1A772F65EA7E00E805C6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "claude-code-notify";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = "chin.claude-code-notify";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "chin.claude-code-notify.watchkitapp";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 26.2;
+			};
+			name = Release;
+		};
+		446B1A7A2F65EA7E00E805C6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "claude-code-notify";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "chin.claude-code-notify";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		446B1A7B2F65EA7E00E805C6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "claude-code-notify";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "chin.claude-code-notify";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		446B1A7D2F65EA7E00E805C6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "chin.claude-code-notifyTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/claude-code-notify.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/claude-code-notify";
+			};
+			name = Debug;
+		};
+		446B1A7E2F65EA7E00E805C6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "chin.claude-code-notifyTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/claude-code-notify.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/claude-code-notify";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		446B1A802F65EA7E00E805C6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "chin.claude-code-notifyUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "claude-code-notify";
+			};
+			name = Debug;
+		};
+		446B1A812F65EA7E00E805C6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "chin.claude-code-notifyUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "claude-code-notify";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		446B1A832F65EA7E00E805C6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "chin.claude-code-notify-Watch-AppTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/claude-code-notify Watch App.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/claude-code-notify Watch App";
+				WATCHOS_DEPLOYMENT_TARGET = 26.2;
+			};
+			name = Debug;
+		};
+		446B1A842F65EA7E00E805C6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "chin.claude-code-notify-Watch-AppTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/claude-code-notify Watch App.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/claude-code-notify Watch App";
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 26.2;
+			};
+			name = Release;
+		};
+		446B1A862F65EA7E00E805C6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "chin.claude-code-notify-Watch-AppUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_TARGET_NAME = "claude-code-notify Watch App";
+				WATCHOS_DEPLOYMENT_TARGET = 26.2;
+			};
+			name = Debug;
+		};
+		446B1A872F65EA7E00E805C6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "chin.claude-code-notify-Watch-AppUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_TARGET_NAME = "claude-code-notify Watch App";
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 26.2;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		446B1A2A2F65EA7C00E805C6 /* Build configuration list for PBXProject "claude-code-notify" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				446B1A732F65EA7E00E805C6 /* Debug */,
+				446B1A742F65EA7E00E805C6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		446B1A752F65EA7E00E805C6 /* Build configuration list for PBXNativeTarget "claude-code-notify Watch App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				446B1A762F65EA7E00E805C6 /* Debug */,
+				446B1A772F65EA7E00E805C6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		446B1A792F65EA7E00E805C6 /* Build configuration list for PBXNativeTarget "claude-code-notify" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				446B1A7A2F65EA7E00E805C6 /* Debug */,
+				446B1A7B2F65EA7E00E805C6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		446B1A7C2F65EA7E00E805C6 /* Build configuration list for PBXNativeTarget "claude-code-notifyTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				446B1A7D2F65EA7E00E805C6 /* Debug */,
+				446B1A7E2F65EA7E00E805C6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		446B1A7F2F65EA7E00E805C6 /* Build configuration list for PBXNativeTarget "claude-code-notifyUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				446B1A802F65EA7E00E805C6 /* Debug */,
+				446B1A812F65EA7E00E805C6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		446B1A822F65EA7E00E805C6 /* Build configuration list for PBXNativeTarget "claude-code-notify Watch AppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				446B1A832F65EA7E00E805C6 /* Debug */,
+				446B1A842F65EA7E00E805C6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		446B1A852F65EA7E00E805C6 /* Build configuration list for PBXNativeTarget "claude-code-notify Watch AppUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				446B1A862F65EA7E00E805C6 /* Debug */,
+				446B1A872F65EA7E00E805C6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 446B1A272F65EA7C00E805C6 /* Project object */;
+}
