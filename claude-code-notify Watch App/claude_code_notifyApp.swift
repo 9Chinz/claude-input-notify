@@ -6,12 +6,35 @@
 //
 
 import SwiftUI
+import UserNotifications
 
 @main
 struct claude_code_notify_Watch_AppApp: App {
+    @State private var sessionStore: WatchSessionStore
+    private let connectivityService: WatchConnectivityService
+    private let notificationDelegate: NotificationDelegate
+
+    init() {
+        let store = WatchSessionStore()
+        _sessionStore = State(initialValue: store)
+
+        let delegate = NotificationDelegate()
+        self.notificationDelegate = delegate
+        UNUserNotificationCenter.current().delegate = delegate
+
+        let connectivity = WatchConnectivityService()
+        self.connectivityService = connectivity
+
+        connectivity.onSessionsReceived = { sessions in
+            Task { @MainActor in
+                store.update(sessions)
+            }
+        }
+    }
+
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            SessionListView(sessions: sessionStore.sessions)
         }
     }
 }
